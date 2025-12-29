@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"vargatamas.pacman.controller"},{"l":"vargatamas.pacman.model"},{"l":"vargatamas.pacman.test"},{"l":"vargatamas.pacman.view"}];updateSearchResults();

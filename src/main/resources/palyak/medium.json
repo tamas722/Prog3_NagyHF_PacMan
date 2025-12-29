@@ -1,0 +1,26 @@
+{
+  "name": "Medium",
+  "rows": [
+    "XXXXXXXXXXXXXXXXXXX",
+    "X C  X        X  CX",
+    "X XX X XXXXXXX X XX",
+    "X    C        C   X",
+    "X X XXXX X XX XXX X",
+    "X    p    X    o  X",
+    "XXXX XX XXXXX XX XX",
+    "OOOX X         X XO",
+    "XXXX X XX XX X XXXX",
+    "O                 O",
+    "XXXX X XXXXX X XXXX",
+    "OOOX X       r X XO",
+    "XXXX XX XXXXX XX XX",
+    "X b  X    X    X  X",
+    "X XX XXX X XXX XX X",
+    "X   X     P       X",
+    "XX XXX XXXXXXX XX X",
+    "X C  X   X   X  CX",
+    "X XXXXXX X XXXX X X",
+    "X                 X",
+    "XXXXXXXXXXXXXXXXXXX"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Easy",
+  "rows": [
+    "XXXXXXXXXXXXXXXXXXX",
+    "X  C     X     C  X",
+    "X XX XXX X XXX XX X",
+    "X                 X",
+    "X XX X XXXXX X XX X",
+    "X  r X       X p  X",
+    "XXXX XXXX XXXX XXXX",
+    "OOOX X       X XOOO",
+    "XXXX X XX XX X XXXX",
+    "O                 O",
+    "XXXX XbXXXXXoX XXXX",
+    "OOOX X       X XOOO",
+    "XXXX X XXXXX X XXXX",
+    "X        X        X",
+    "X XX XXX X XXX XX X",
+    "X  X     P     X  X",
+    "XX X X XXXXX X X XX",
+    "X  C X   X   X C  X",
+    "X XXXXXX X XXXXXX X",
+    "X                 X",
+    "XXXXXXXXXXXXXXXXXXX"
+  ]
+}

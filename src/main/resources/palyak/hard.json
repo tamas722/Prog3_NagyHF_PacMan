@@ -1,0 +1,26 @@
+{
+  "name": "Hard",
+  "rows": [
+    "XXXXXXXXXXXXXXXXXXX",
+    "XC X     b     X CX",
+    "X X XXXXXX XX X X X",
+    "X        X      X X",
+    "X C XXX  X X XX C X",
+    "XX X     X     XXXX",
+    "X    XXXXrXXXX    X",
+    "X XX     p     XX X",
+    "O  XXX XXXXX XXX  O",
+    "XXXX     o     XXXX",
+    "X    XXXXXXX XXX  X",
+    "X X      X      X X",
+    "X XXX XXXXXXX XXX X",
+    "X C      X      C X",
+    "XXXX XXX X XXX XXXX",
+    "X    X   P   X    X",
+    "X XX X XXXXX X XX X",
+    "X  C X       X C  X",
+    "O XXXXX XXXX XXXX O",
+    "X   X    O        X",
+    "XXXXXXXXXXXXXXXXXXX"
+  ]
+}
